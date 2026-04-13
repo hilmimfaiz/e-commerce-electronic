@@ -1,0 +1,2 @@
+Email		: rika@store.com
+Password	: 12345678
